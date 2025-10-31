@@ -1,5 +1,5 @@
 import os
-os.environ.setdefault('DJANGO.SETTINGS_MODULE','FBV_EMP.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE','FBV_EMP.settings')
 import django
 django.setup()
 
@@ -15,5 +15,5 @@ def populate(n):
         fename = faker.name()
         fesal = randint(10000,20000)
         feaddr = faker.city()
-        emp_record = Employee.object.get_or_create(eno=feno, ename=fename, esal=fesal, eaddr = feaddr)
+        emp_record = Employee.objects.get_or_create(eno=feno, ename=fename, esal=fesal, eaddr = feaddr)
 populate(10)

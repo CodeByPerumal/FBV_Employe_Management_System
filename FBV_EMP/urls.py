@@ -23,6 +23,7 @@ urlpatterns = [
     path("", views.show_view, name = 'show'),
     path("insert/", views.insert_view, name="insert"),
     path("delete/<int:pk>/", views.delete_view, name='delete'),
-    path("update/<int:pk>/", views.update_view, name = 'update')
+    path("update/<int:pk>/", views.update_view, name = 'update'),
+    path("agg/", views.display_view, name="aggregate"),
 
 ]

@@ -5,3 +5,6 @@ class Employee(models.Model):
     ename = models.CharField()
     esal = models.FloatField()
     eaddr = models.CharField()
+
+    def __str__(self):
+        return f"{self.eno} - {self.ename}"
